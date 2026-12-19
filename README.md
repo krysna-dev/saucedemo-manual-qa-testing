@@ -1,4 +1,4 @@
-# SauceDemo E-Commerce Manual QA Testing Portfolio
+## SauceDemo E-Commerce Manual QA Testing Portfolio
 
 End-to-end manual quality assurance testing project for the **[SauceDemo (Swag Labs)](https://www.saucedemo.com/)** e-commerce web application. This repository demonstrates structured test planning, test case design, defect tracking with reproducible evidence, execution reporting, and release readiness assessment.
 
