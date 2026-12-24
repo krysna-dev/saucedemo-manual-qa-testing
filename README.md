@@ -36,5 +36,5 @@ End-to-end manual quality assurance testing project for the **[SauceDemo (Swag L
 2. **Checkout & Cart Blockers (`error_user`):** Users encounter JavaScript console errors when adding/removing specific items (`BUG-005`) and cannot enter Last Name or click `Finish` to complete checkout (`BUG-007`).
 3. **Catalog, Sorting & UI Defects (`problem_user` / `visual_user` / `performance_glitch_user`):** Duplicate product images (`BUG-001`), misaligned UI controls (`BUG-002`), broken product sorting (`BUG-003`), and ~5-second load delays (`BUG-004`).
 
-### Release Recommendation: **NO-GO**
+## Release Recommendation: **NO-GO**
 Recommend **holding production release** until Critical and High-severity defects—specifically **`BUG-007`** (blocked checkout completion), **`BUG-005`** (cart action JS failures), and **`BUG-008`** (empty-cart $0.00 checkout allowed)—are resolved and regression tested.
