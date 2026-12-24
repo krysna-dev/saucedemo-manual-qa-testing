@@ -24,7 +24,7 @@ End-to-end manual quality assurance testing project for the **[SauceDemo (Swag L
 * **Environment Tested:** Google Chrome (Desktop) & Mobile Viewport (`375x667` via Chrome DevTools)
 * **User Personas Covered:** `standard_user`, `locked_out_user`, `problem_user`, `performance_glitch_user`, `error_user`, `visual_user`
 
-### Key Metrics at a Glance
+## Key Metrics at a Glance
 * **Total Test Cases Executed:** 36 / 36 (100%)
 * **Passed:** 28 (**77.8%**)
 * **Failed:** 8 (**22.2%**)
